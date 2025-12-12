@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧠 Cancer Solution Provider | Awareness & Support</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🧠</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🧠 Cancer Solution Provider: Awareness, Support & Self-Care</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#resources">Resources</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+                        <section id="data-privacy">
+                            <h2>Data Privacy & Storage</h2>
+                            <p>Your self-assessments, symptoms, and brain game scores are stored only in your browser using local storage. No data is sent to any server or shared with others. You can clear your data at any time by clearing your browser's local storage.</p>
+                        </section>
+                <section id="dashboard">
+                    <h2>Your Cognitive Health Dashboard</h2>
+                    <div id="dashboardContent">
+                        <p>Track your self-assessments, symptoms, and brain game scores here. <strong>All your data is private and stays in your browser.</strong></p>
+                        <ul>
+                            <li><strong>Last Self-Assessment:</strong> <span id="lastAssessment">No data yet</span></li>
+                            <li><strong>Symptoms Tracked:</strong> <span id="symptomCount">0</span></li>
+                            <li><strong>Brain Game High Score:</strong> <span id="brainGameScore">0</span></li>
+                        </ul>
+                    </div>
+                </section>
+        <section id="about">
+            <h2>About This Project</h2>
+            <p>This web application is designed to raise awareness, provide support, and share resources for those affected by cancer. Explore educational content, track symptoms, find support resources, take an awareness quiz, and access mental health tools.</p>
+        </section>
+        <section id="cognitive-assessment">
+            <h2>Cognitive Self-Assessment</h2>
+            <form id="cognitiveForm">
+                <p>In the past week, have you experienced any of the following?</p>
+                <label><input type="checkbox" name="cog1" value="memory"> Memory problems</label><br>
+                <label><input type="checkbox" name="cog2" value="attention"> Trouble concentrating</label><br>
+                <label><input type="checkbox" name="cog3" value="fatigue"> Unusual fatigue</label><br>
+                <label><input type="checkbox" name="cog4" value="mood"> Mood changes</label><br>
+                <label><input type="checkbox" name="cog5" value="sleep"> Sleep difficulties</label><br>
+                <button type="submit">Submit Assessment</button>
+            </form>
+            <div id="cognitiveResult"></div>
+        </section>
+        <section id="education">
+            <h2>Educational Awareness</h2>
+            <ul>
+                <li><strong>What is Cancer?</strong> Cancer is a group of diseases involving abnormal cell growth with the potential to invade or spread to other parts of the body.</li>
+                <li><strong>Prevention Tips:</strong> Avoid tobacco, eat healthy, stay active, protect yourself from the sun, get vaccinated, and regular screenings.</li>
+                <li><strong>Common Symptoms:</strong> Unexplained weight loss, fatigue, lumps, pain, skin changes, and persistent cough.</li>
+            </ul>
+        </section>
+        <section id="symptom-tracker">
+            <h2>Symptom Tracker</h2>
+            <form id="symptomForm">
+                <input type="text" id="symptomInput" placeholder="Enter symptom (e.g., headache, forgetfulness, fatigue)..." required>
+                <button type="submit">Add Symptom</button>
+            </form>
+            <ul id="symptomList"></ul>
+        </section>
+        <section id="resource-finder">
+            <h2>Resource Finder</h2>
+            <p>Find support groups, hospitals, and helplines:</p>
+            <ul>
+                <li><a href="#" onclick="alert('Support Group: Cancer Support Community, Phone: 123-456-7890')">Cancer Support Community</a></li>
+                <li><a href="#" onclick="alert('Hospital: City Oncology Center, Phone: 987-654-3210')">City Oncology Center</a></li>
+                <li><a href="#" onclick="alert('Helpline: National Cancer Helpline, Phone: 800-123-4567')">National Cancer Helpline</a></li>
+            </ul>
+        </section>
+        <section id="quiz">
+            <h2>Cancer Awareness Quiz</h2>
+            <form id="quizForm">
+                <div id="quizQuestion"></div>
+                <button type="submit">Submit Answer</button>
+            </form>
+            <div id="quizResult"></div>
+        </section>
+        <section id="mental-health">
+            <h2>Mental Health & Wellness</h2>
+            <ul>
+                <li>Practice mindfulness and relaxation techniques.</li>
+                <li>Connect with friends, family, or support groups.</li>
+                <li>Seek professional help if feeling overwhelmed.</li>
+            </ul>
+        </section>
+
+        <section id="brain-game">
+            <h2>Brain Game: Memory Match</h2>
+            <p>Test your memory! Click the cards to find matching pairs.</p>
+            <div id="gameBoard" style="display: flex; flex-wrap: wrap; max-width: 320px; margin: 0 auto;"></div>
+            <p id="gameStatus"></p>
+        </section>
+        </section>
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <form id="contactForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Cancer Awareness Hackathon Project</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
